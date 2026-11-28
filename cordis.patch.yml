@@ -1,0 +1,8 @@
+- insert:
+    - id: paper-reader
+      name: '@local/paper-reader'
+    - id: paper-reader-translator
+      name: '@deepseek-ai/dsh-experimental-translator'
+      config:
+        provider: bing
+        timeoutMs: 30000

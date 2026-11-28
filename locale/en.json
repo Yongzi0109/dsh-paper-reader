@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Paper Reader",
+    "description": "Read papers in the right sidebar, highlight passages, keep notes, and ask the conversation about what you are reading.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "论文阅读器",
+    "description": "在右侧边栏阅读论文、标记重点、记录笔记，并随时就选中的内容向对话提问。",
+    "detail": "docs/DETAIL.md"
+  }
+}
